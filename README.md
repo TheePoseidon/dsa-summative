@@ -78,3 +78,5 @@ Compile and Run
 
 ```gcc -Wall -Wextra -std=c99 -o log-compression_1 log-compression.c```
 ```./log-compression_1```
+
+Video link: https://drive.google.com/drive/folders/1uSxDJguZKNkrdPmMhUdHRWgJgvZ60aJ0?usp=sharing
