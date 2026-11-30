@@ -1,4 +1,26 @@
-# Event Log Session(3 events)
-ID: 1 | Type: Temp | Sensor: 123 | Time: 2026-10-19 08:14:18 | Severity: 4
-ID: 2 | Type: Low battery | Sensor: 789 | Time: 2026-10-19 08:15:03 | Severity: 5
-ID: 3 | Type: Sensor failure | Sensor: 456 | Time: 2026-10-19 08:15:32 | Severity: 1
+# Event Log Session(25 events)
+ID: 3 | Type: Moisture | Sensor: 908 | Time: 2026-11-28 17:16:33 | Severity: 2
+ID: 4 | Type: Light intensity | Sensor: 890 | Time: 2026-11-28 17:18:56 | Severity: 3
+ID: 5 | Type: Energy | Sensor: 567 | Time: 2026-11-28 17:21:26 | Severity: 4
+ID: 6 | Type: Solar | Sensor: 784 | Time: 2026-11-28 17:22:13 | Severity: 5
+ID: 7 | Type: Heat | Sensor: 768 | Time: 2026-11-28 17:22:42 | Severity: 3
+ID: 8 | Type: Height | Sensor: 489 | Time: 2026-11-28 17:23:26 | Severity: 1
+ID: 9 | Type: Length | Sensor: 645 | Time: 2026-11-28 17:23:47 | Severity: 1
+ID: 10 | Type: Base | Sensor: 723 | Time: 2026-11-28 17:24:45 | Severity: 3
+ID: 11 | Type: Depth | Sensor: 387 | Time: 2026-11-28 17:26:30 | Severity: 5
+ID: 12 | Type: Gravity | Sensor: 483 | Time: 2026-11-28 17:27:00 | Severity: 2
+ID: 13 | Type: sound meter | Sensor: 635 | Time: 2026-11-28 17:27:50 | Severity: 2
+ID: 14 | Type: motion | Sensor: 257 | Time: 2026-11-28 17:29:05 | Severity: 4
+ID: 15 | Type: Distance | Sensor: 274 | Time: 2026-11-28 17:47:34 | Severity: 5
+ID: 16 | Type: Density | Sensor: 646 | Time: 2026-11-28 17:47:59 | Severity: 3
+ID: 17 | Type: Time | Sensor: 844 | Time: 2026-11-28 17:49:07 | Severity: 2
+ID: 18 | Type: 777 | Sensor: 777 | Time: 2026-11-28 17:50:07 | Severity: 1
+ID: 19 | Type: Probability | Sensor: 655 | Time: 2026-11-28 17:50:34 | Severity: 1
+ID: 20 | Type: Thickness | Sensor: 999 | Time: 2026-11-28 17:51:00 | Severity: 3
+ID: 21 | Type: Thinness | Sensor: 990 | Time: 2026-11-28 17:51:17 | Severity: 5
+ID: 22 | Type: Straightness | Sensor: 866 | Time: 2026-11-28 17:52:00 | Severity: 4
+ID: 23 | Type: Linear motion | Sensor: 433 | Time: 2026-11-28 17:52:24 | Severity: 5
+ID: 24 | Type: Timer | Sensor: 344 | Time: 2026-11-28 17:53:06 | Severity: 2
+ID: 25 | Type: Power | Sensor: 232 | Time: 2026-11-28 17:53:26 | Severity: 5
+ID: 26 | Type: ECU | Sensor: 321 | Time: 2026-11-28 17:53:54 | Severity: 2
+ID: 27 | Type: Room Temperature | Sensor: 898 | Time: 2026-11-28 18:07:25 | Severity: 4
